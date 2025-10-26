@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>display last modified</title>
+<meta name="viewpoint"
+      content="width=device-width, initial-scale=1">
+</head>
+<body>
+<h1>displaying the last modifed date</h1>
+<p> this page was last modifed:
+<script>
+document.write(document.lastmodified);
+</script>
+</p>
+</body>
+</html>
